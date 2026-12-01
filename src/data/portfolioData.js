@@ -53,6 +53,19 @@ export const projects = [
   },
   {
     id: '05',
+    title: 'Mohakin Climbers',
+    category: 'Tourism & Adventure',
+    filterCat: 'Web Apps',
+    desc: 'Official website for Mohakin Climbers, showcasing Kilimanjaro trekking routes, expedition packages, and adventure booking.',
+    longDesc: 'Designed and deployed the live production website for Mohakin Climbers (mohakinclimbers.org). Features mountain expedition itineraries, trekker resources, responsive mobile-first design, and direct booking inquiry flows.',
+    stack: ['React', 'Vite', 'JavaScript', 'Responsive UI'],
+    status: 'Live Project',
+    statusType: 'live',
+    link: 'https://mohakinclimbers.org',
+    highlights: ['Live Custom Domain (mohakinclimbers.org)', 'Expedition & Route Showcase', 'Mobile-First Booking Experience']
+  },
+  {
+    id: '06',
     title: 'Personal Trading Workstation',
     category: 'Trading Technology',
     filterCat: 'In Development',
@@ -65,7 +78,7 @@ export const projects = [
     highlights: ['Live Market Data API', 'Risk & Position Management', 'Automated Indicator Tools']
   },
   {
-    id: '06',
+    id: '07',
     title: 'Full-Stack E-Commerce Engine',
     category: 'Web Application',
     filterCat: 'Web Apps',
@@ -113,7 +126,7 @@ export const skillCategories = [
 ];
 
 export const stats = [
-  { label: 'Projects Built', value: '6 Projects' },
+  { label: 'Projects Built', value: '7 Projects' },
   { label: 'Education', value: 'B.Sc. IT (MMUST)' },
   { label: 'Experience', value: 'M&E & Tech' },
   { label: 'Location', value: 'Kenya 🇰🇪' }
